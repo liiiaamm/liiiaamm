@@ -8,9 +8,13 @@
   <a href="mailto:egsn.liam@gmail.com">egsn.liam@gmail.com</a>
 </p>
 
-Final-year **Mathematical Engineering and AI** student at Comillas ICAI, Madrid. I like problems where the maths has to survive real software: a model that runs on a robot, a forecast that drives a decision, an LLM that has to reason over a messy knowledge base.
+Final-year **Mathematical Engineering and AI** student at Comillas ICAI, Madrid. I like taking AI from research to systems that hold up in the real world, whether that is a robot, a forecast behind a decision or an assistant that has to make sense of messy documents.
 
-**Now.** Writing my bachelor’s thesis on time-series foundation models (TimesFM) for energy forecasting, in collaboration with the **Barcelona Supercomputing Center (BSC)**. Back on the AI team at **Kearney** (Graph RAG over industrial knowledge graphs) after a summer internship. Before that, deep learning for financial time series at **Finaipro**. Exchange at **UIUC** in spring 2027.
+**Now.** Writing my bachelor’s thesis on time-series foundation models (TimesFM) in collaboration with the **Barcelona Supercomputing Center (BSC)**. In January I start an exchange semester in Computer Science at **UIUC**.
+
+**Before.** Two internships in 2026 on the Data & AI team at **Kearney**, working with a client on both the strategy and the implementation of an AI solution. Earlier, machine learning for financial time series at **Finaipro**.
+
+**Lately.** Won the Resilient & Safe City track at the Leukerbad Robotics Hackathon with [BackTogether](https://hackatoneros.github.io/BackTogether/), a drone and a robot that find lost children and call their parents. Also built [GA2MODEL](https://hackatoneros.github.io/ga2model-demo/) at IndesIAHack, which turns supplier drawings into 3D models for a challenge set by Técnicas Reunidas.
 
 ## Projects
 
@@ -54,12 +58,12 @@ Most of these run in the browser. Click a card to open it.
 ## Toolkit
 
 **Languages:** Python · TypeScript · SQL · C++ · C# · R · MATLAB · Bash  
-**ML and AI:** PyTorch · scikit-learn · Hugging Face · LangChain · LangGraph · RAG · multi-agent systems  
+**ML and AI:** PyTorch · scikit-learn · Hugging Face · LangChain · RAG · multi-agent systems  
 **Optimisation and robotics:** Pyomo · Gurobi · HiGHS · ROS 2  
 **Infra:** Git · Docker · AWS · Databricks
 
 ## Outside the repo
 
-Co-founder of the **ICAI Quantitative Finance Club** and Head of Partnerships at the **Comillas PE&VC Club**. Spanish native, English C1. Usually in the mountains when not at a keyboard: trail running, skiing, and some football.
+Leading founder of [**Quant & AI Strategies**](https://www.linkedin.com/company/quant-and-ai-strategies/), Spain’s first undergraduate quant finance club, and board member of the [**Comillas PE & VC Club**](https://comillaspevcclub.es/), where I have taught private equity to more than 20 students. Spanish native, English C1. Usually in the mountains when not at a keyboard: trail running, skiing, and some football.
 
 <sub>The header is a day in the mountains, from first light to night, same as the website. The orange line is gradient descent with momentum on that terrain.</sub>
